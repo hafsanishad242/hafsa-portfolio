@@ -57,11 +57,10 @@ export default function Projects() {
             <button
               key={cat}
               onClick={() => setActiveFilter(cat)}
-              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
-                activeFilter === cat
+              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${activeFilter === cat
                   ? 'bg-[#00E88F] text-black shadow-[0_0_15px_rgba(0,232,143,0.3)] font-semibold'
                   : 'bg-[#061412]/80 text-gray-300 border border-white/[0.08] hover:border-[#00E88F]/40 hover:text-white'
-              }`}
+                }`}
             >
               {cat}
             </button>
@@ -128,7 +127,7 @@ export default function Projects() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-4 py-2 bg-[#00E88F] hover:bg-[#00F19A] text-black font-semibold text-xs sm:text-sm rounded-lg transition-all shadow-[0_0_15px_rgba(0,232,143,0.25)]"
                     >
-                      <span>Live Preview</span>
+                      <span>Live Demo</span>
                       <ExternalLink className="w-3.5 h-3.5 stroke-[2.5]" />
                     </a>
                   )}

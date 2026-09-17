@@ -15,30 +15,26 @@ export const portfolioData = {
     logoText: "Hafsa",
     avatar: "https://res.cloudinary.com/nmrxsjhh/image/upload/v1789282408/1779864870663_xf6j1p.jpg",
     resumeUrl: "/resume.pdf",
-    email: "chandni.chauhan@example.com",
-    location: "San Francisco, CA / Remote",
+    email: "hafsanishad242@gmail.com",
+    location: "Kollam Kerala",
     status: "Available for freelance & full-time roles",
   },
 
   socials: [
     {
       name: "GitHub",
-      url: "https://github.com",
+      url: "https://github.com/hafsanishad242",
       icon: "Github",
     },
     {
       name: "LinkedIn",
-      url: "https://linkedin.com",
+      url: "https://linkedin.com/in/hafsanishad",
       icon: "Linkedin",
     },
-    {
-      name: "X (Twitter)",
-      url: "https://x.com",
-      icon: "Twitter",
-    },
+
     {
       name: "Email",
-      url: "mailto:chandni.chauhan@example.com",
+      url: "mailto:hafsanishad242@gmail.com",
       icon: "Mail",
     },
   ],

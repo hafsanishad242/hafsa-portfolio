@@ -45,19 +45,7 @@ export default function Footer({ setActiveSection }) {
             </p>
           </div>
 
-          {/* Quick Links */}
-          <div className="flex flex-wrap items-center justify-center gap-6">
-            {navLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.href}
-                onClick={(e) => handleNavClick(e, link.href)}
-                className="text-gray-400 hover:text-[#00E88F] text-sm transition-colors"
-              >
-                {link.name}
-              </a>
-            ))}
-          </div>
+
 
           {/* Scroll to Top */}
           <div>
@@ -75,10 +63,7 @@ export default function Footer({ setActiveSection }) {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
           <p>© {new Date().getFullYear()} {personal.name}. All rights reserved.</p>
           <div className="flex items-center gap-4">
-
-            <span>Powered by
-              •
-              PromptLogix</span>
+            <span>Powered by PromptLogix</span>
           </div>
         </div>
       </div>
